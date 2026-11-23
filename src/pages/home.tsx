@@ -17,16 +17,16 @@ import {
   BookOpen,
   GraduationCap,
   FileText,
-  ClipboardCheck,
+  // ClipboardCheck,
   CheckCircle2,
   ShieldCheck,
   Clock,
   Users,
   Award,
   Lightbulb,
-  PenLine,
+  // PenLine,
   BookMarked,
-  MessageSquareText,
+  // MessageSquareText,
   Building2,
   Presentation,
 } from "lucide-react";
@@ -64,36 +64,36 @@ const benefits = [
   "Support aligned with your university guidelines",
 ];
 
-const steps = [
-  {
-    number: "01",
-    title: "Share Your Requirements",
-    description:
-      "Tell us about your subject, research topic, university guidelines and academic requirements.",
-    icon: MessageSquareText,
-  },
-  {
-    number: "02",
-    title: "Get a Research Plan",
-    description:
-      "We help you understand the scope, structure, milestones and approach for your research.",
-    icon: ClipboardCheck,
-  },
-  {
-    number: "03",
-    title: "Work Through Your Research",
-    description:
-      "Receive structured guidance, feedback and editing support as you develop your work.",
-    icon: PenLine,
-  },
-  {
-    number: "04",
-    title: "Review & Refine",
-    description:
-      "Review the final formatting, citations, language and presentation against your requirements.",
-    icon: GraduationCap,
-  },
-];
+// const steps = [
+//   {
+//     number: "01",
+//     title: "Share Your Requirements",
+//     description:
+//       "Tell us about your subject, research topic, university guidelines and academic requirements.",
+//     icon: MessageSquareText,
+//   },
+//   {
+//     number: "02",
+//     title: "Get a Research Plan",
+//     description:
+//       "We help you understand the scope, structure, milestones and approach for your research.",
+//     icon: ClipboardCheck,
+//   },
+//   {
+//     number: "03",
+//     title: "Work Through Your Research",
+//     description:
+//       "Receive structured guidance, feedback and editing support as you develop your work.",
+//     icon: PenLine,
+//   },
+//   {
+//     number: "04",
+//     title: "Review & Refine",
+//     description:
+//       "Review the final formatting, citations, language and presentation against your requirements.",
+//     icon: GraduationCap,
+//   },
+// ];
 
 const stats = [
   { icon: Users, title: "Personalized", label: "One-to-one guidance" },
