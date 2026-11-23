@@ -62,7 +62,7 @@ export default function Services() {
     },
     {
       icon: Presentation,
-      title: "PPT",
+      title: "PPT Designing",
       description:
         "Transform complex research findings into clear, engaging and professionally designed academic presentations.",
     },

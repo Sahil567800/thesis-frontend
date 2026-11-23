@@ -5,6 +5,7 @@ import MainLayout from './components/mainLayout/mainLayout'
 import Home from './pages/home'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import Services from './pages/services'
+import WhatsAppButton from './components/common/whatsapp'
 function App() {
 
 
@@ -17,6 +18,7 @@ function App() {
             <Route path='/services' element={<Services/>}></Route>
           </Route>
         </Routes>
+        <WhatsAppButton></WhatsAppButton>
       </BrowserRouter>
     </>
   )
