@@ -1,4 +1,6 @@
 
+import { motion } from "motion/react";
+
 import {
   Accordion,
   AccordionContent,
@@ -50,7 +52,13 @@ const FAQ = () => {
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
 
         {/* Left Content */}
-        <div className="space-y-5">
+        <motion.div
+          initial={{ opacity: 0, x: -40 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: 0.7, ease: "easeOut" }}
+          className="space-y-5"
+        >
           <span className="text-sm font-semibold tracking-widest uppercase text-primary">
             FAQs
           </span>
@@ -77,30 +85,44 @@ const FAQ = () => {
               Contact our team →
             </a>
           </div>
-        </div>
+        </motion.div>
 
         {/* Right Accordion */}
-        <div>
-          <Accordion
-            className="w-full"
-          >
+        <motion.div
+          initial={{ opacity: 0, x: 40 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.7, ease: "easeOut", delay: 0.2 }}
+        >
+          <Accordion className="w-full">
             {faqs.map((faq, index) => (
-              <AccordionItem
+              <motion.div
                 key={index}
-                value={`item-${index}`}
-                className="border-b border-slate-200 py-2"
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{
+                  duration: 0.5,
+                  delay: index * 0.08,
+                  ease: "easeOut",
+                }}
               >
-                <AccordionTrigger className="text-left text-base md:text-lg font-semibold text-slate-800 hover:text-primary hover:no-underline">
-                  {faq.question}
-                </AccordionTrigger>
+                <AccordionItem
+                  value={`item-${index}`}
+                  className="border-b border-slate-200 py-2"
+                >
+                  <AccordionTrigger className="text-left text-base md:text-lg font-semibold text-slate-800 hover:text-primary hover:no-underline transition-colors duration-300">
+                    {faq.question}
+                  </AccordionTrigger>
 
-                <AccordionContent className="text-slate-600 text-sm md:text-base leading-relaxed">
-                  {faq.answer}
-                </AccordionContent>
-              </AccordionItem>
+                  <AccordionContent className="text-slate-600 text-sm md:text-base leading-relaxed">
+                    {faq.answer}
+                  </AccordionContent>
+                </AccordionItem>
+              </motion.div>
             ))}
           </Accordion>
-        </div>
+        </motion.div>
 
       </div>
     </section>

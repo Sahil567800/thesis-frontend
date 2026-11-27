@@ -1,8 +1,6 @@
 
 import { motion } from "framer-motion";
 import { Button } from "../components/ui/button";
-import bannerImg from '/images/banner/thesis-banner.jpg'
-import aboutImg from '/images/about/thesis-about.avif'
 import whyImg from '/images/why/thesis-why.avif'
 import { Link } from "react-router-dom";
 import {
@@ -17,21 +15,19 @@ import {
   BookOpen,
   GraduationCap,
   FileText,
-  // ClipboardCheck,
   CheckCircle2,
   ShieldCheck,
   Clock,
   Users,
-  Award,
   Lightbulb,
-  // PenLine,
   BookMarked,
-  // MessageSquareText,
-  Building2,
   Presentation,
 } from "lucide-react";
 import Testimonials from "../components/common/testimonial";
 import FAQ from "../components/common/FAQ";
+import Banner from "../components/common/banner";
+import About from "../components/common/about";
+import CTA from "../components/common/CTA";
 
 
 const services = [
@@ -121,258 +117,12 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-background overflow-hidden">
 
-      <section className="relative flex min-h-170 items-center overflow-hidden bg-green-950">
-
-        {/* Background image */}
-        <img
-          src={bannerImg}
-          alt="Student working on academic research"
-          className="absolute inset-0 h-full w-full object-cover"
-        />
-
-        {/* Dark overlay */}
-        <div className="absolute inset-0 bg-linear-to-r from-green-950/95 via-green-950/80 to-green-950/35" />
-
-        {/* Content */}
-        <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-24 lg:px-10">
-          <div className="max-w-3xl">
-
-            {/* Badge */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5 }}
-              className="mb-7 inline-flex items-center gap-2 rounded-full border border-yellow-400/40 bg-white/10 px-4 py-2 text-sm text-yellow-300 backdrop-blur-md"
-            >
-              <BookOpen size={16} />
-              Your Academic Success Starts Here
-            </motion.div>
-
-            {/* Heading */}
-            <motion.h1
-              initial={{ opacity: 0, y: 25 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7 }}
-              className="text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-7xl"
-            >
-              Turn Your Research
-              <span className="block text-yellow-400">
-                Into Excellence.
-              </span>
-            </motion.h1>
-
-            {/* Description */}
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.2 }}
-              className="mt-7 max-w-2xl text-base leading-8 text-green-50/85 sm:text-lg"
-            >
-              Get expert academic guidance for your thesis, dissertation,
-              research proposal, and literature review. We help you approach
-              every academic milestone with clarity and confidence.
-            </motion.p>
-
-            {/* Features */}
-            <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-sm text-white/90">
-              {[
-                "Expert Research Guidance",
-                "Structured Academic Support",
-                "Quality-Focused Editing",
-              ].map((item) => (
-                <div key={item} className="flex items-center gap-2">
-                  <CheckCircle2 size={17} className="text-yellow-400" />
-                  {item}
-                </div>
-              ))}
-            </div>
-
-            {/* CTA buttons */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.4 }}
-              className="mt-10 flex flex-wrap gap-4"
-            >
-              <Link
-                to="/services"
-                className="inline-flex items-center gap-3 rounded-lg bg-yellow-400 px-7 py-4 font-semibold text-green-950 transition-all hover:bg-yellow-300 hover:shadow-lg"
-              >
-                Explore Our Services
-                <ArrowRight size={19} />
-              </Link>
+      <Banner heading="Your Academic Success Starts Here" sub=" Turn Your Research" highlight="Into Excellence" para=" Get expert academic guidance for your thesis, dissertation, research proposal, and literature review. We help you approach
+              every academic milestone with clarity and confidence." btn="Explore Our Services"></Banner>
 
 
-            </motion.div>
-
-          </div>
-        </div>
-
-        {/* Bottom decorative accent */}
-        <div className="absolute bottom-0 left-0 h-1 w-full bg-linear-to-r from-green-700 via-yellow-400 to-green-700" />
-
-      </section>
-
-
-
-      {/* ABOUT US SECTION */}
-      <section
-        id="about"
-        className="relative pt-20 pb-24 lg:pt-28 lg:pb-32 overflow-hidden"
-      >
-        {/* Background */}
-        <div className="absolute inset-0 bg-linear-to-br from-green-50 via-white to-amber-50/50" />
-        <div className="absolute top-20 right-0 w-80 h-80 bg-green-100/50 rounded-full blur-3xl" />
-
-        <div className="max-w-7xl mx-auto px-5 lg:px-8 relative">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
-
-            {/* LEFT CONTENT */}
-            <motion.div
-              initial={{ opacity: 0, x: -35 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.7 }}
-            >
-              {/* Badge */}
-              <div className="inline-flex items-center gap-2 rounded-full bg-green-100 text-primary px-4 py-2 text-sm font-medium mb-7">
-                <Building2 className="h-4 w-4" />
-                About AtuleWrites
-              </div>
-
-              {/* Heading */}
-              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground leading-[1.12] mb-7">
-                Empowering Academic
-                <span className="text-primary"> Excellence </span>
-                Through Expert Guidance.
-              </h2>
-
-              {/* Description */}
-              <p className="text-lg text-muted-foreground leading-relaxed mb-9">
-                AtuleWrites has over 6 years of experience supporting students,
-                researchers and scholars in their academic journeys. We provide
-                personalized research guidance, thesis and dissertation support,
-                and professional editing services, helping individuals achieve
-                their academic goals with confidence, clarity and quality.
-              </p>
-
-              {/* Experience and stats */}
-              <div className="grid grid-cols-2 gap-5 mb-9">
-                <div className="bg-white border border-green-100 rounded-2xl p-5 shadow-sm">
-                  <h3 className="text-2xl font-bold text-primary">6+</h3>
-                  <p className="text-sm text-muted-foreground mt-2">
-                    Years of Experience
-                  </p>
-                </div>
-
-                <div className="bg-white border border-green-100 rounded-2xl p-5 shadow-sm">
-                  <h3 className="text-2xl font-bold text-primary">
-                    Expert
-                  </h3>
-                  <p className="text-sm text-muted-foreground mt-2">
-                    Academic Guidance
-                  </p>
-                </div>
-              </div>
-
-              {/* CTA */}
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Button
-                  size="lg"
-                  className="bg-primary hover:bg-primary/90 h-12 px-7"
-                 
-                >
-                  <a href="#contact">
-                    Get in Touch
-                    <ArrowRight className="ml-2 h-4 w-4" />
-                  </a>
-                </Button>
-
-                <Button
-                  size="lg"
-                  variant="outline"
-                  className="h-12 px-7 border-primary text-primary hover:bg-green-50"
-              
-                >
-                  <a href="#services">Our Services</a>
-                </Button>
-              </div>
-            </motion.div>
-
-            {/* RIGHT VISUAL */}
-            <motion.div
-              initial={{ opacity: 0, x: 35 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.7, delay: 0.2 }}
-              className="relative"
-            >
-              <div className="relative rounded-[2rem] overflow-hidden shadow-2xl">
-                <img
-                  src={aboutImg}
-                  alt="Academic research and professional workspace"
-                  className="w-full h-[420px] lg:h-[540px] object-cover"
-                />
-
-                {/* Image Overlay */}
-                <div className="absolute inset-0 bg-linear-to-t from-green-950/80 via-transparent to-transparent" />
-
-                {/* Image Content */}
-                <div className="absolute bottom-0 left-0 p-7 lg:p-10">
-                  <span className="text-amber-300 text-sm font-semibold uppercase tracking-widest">
-                    AtuleWrites
-                  </span>
-
-                  <h3 className="text-2xl lg:text-3xl font-bold text-white mt-3">
-                    Six Years of Supporting Academic Journeys
-                  </h3>
-
-                  <p className="text-green-50/90 mt-3 text-sm max-w-md">
-                    Dedicated to making academic research more structured,
-                    accessible and meaningful.
-                  </p>
-                </div>
-              </div>
-
-              {/* Floating Experience Card */}
-              <motion.div
-                animate={{ y: [0, -8, 0] }}
-                transition={{ duration: 3, repeat: Infinity }}
-                className="absolute -bottom-5 -left-5 bg-white shadow-xl border border-green-100 rounded-xl p-4 hidden sm:flex items-center gap-3"
-              >
-                <div className="bg-amber-100 p-2 rounded-lg">
-                  <Award className="h-6 w-6 text-yellow-700" />
-                </div>
-
-                <div>
-                  <p className="text-sm font-semibold">6+ Years</p>
-                  <p className="text-xs text-muted-foreground">
-                    Academic Experience
-                  </p>
-                </div>
-              </motion.div>
-
-              {/* Floating Quality Card */}
-              <motion.div
-                animate={{ y: [0, 8, 0] }}
-                transition={{ duration: 3, repeat: Infinity, delay: 1 }}
-                className="absolute -top-5 -right-5 bg-white shadow-xl border border-green-100 rounded-xl p-4 hidden sm:flex items-center gap-3"
-              >
-                <ShieldCheck className="h-7 w-7 text-primary" />
-
-                <div>
-                  <p className="text-sm font-semibold">Quality Focused</p>
-                  <p className="text-xs text-muted-foreground">
-                    Responsible Research
-                  </p>
-                </div>
-              </motion.div>
-            </motion.div>
-
-          </div>
-        </div>
-      </section>
-
+   
+    <About></About>
 
       {/* TRUST INDICATORS */}
       <section className="py-12 bg-green-50/80 border-y border-green-100">
@@ -498,7 +248,7 @@ export default function Home() {
                 />
 
                 {/* Image Overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-green-950/80 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-linear-t from-green-950/80 via-transparent to-transparent" />
 
                 {/* Bottom Content */}
                 <div className="absolute bottom-0 left-0 p-7 lg:p-10">
@@ -691,79 +441,9 @@ export default function Home() {
         </div>
       </section>
 
-
-      {/* TESTIMONIAL PLACEHOLDER */}
-      {/* <section className="py-20 bg-green-50/60">
-        <div className="max-w-4xl mx-auto px-5 lg:px-8 text-center">
-          <Quote className="h-12 w-12 text-gold mx-auto mb-6" />
-
-          <span className="text-sm font-semibold text-primary uppercase tracking-widest">
-            Student Experiences
-          </span>
-
-          <h2 className="text-3xl sm:text-4xl font-bold mt-4 mb-5">
-            Your Academic Journey Matters
-          </h2>
-
-          <p className="text-muted-foreground text-lg leading-relaxed max-w-2xl mx-auto">
-            Every research journey is different. Our goal is to make the
-            process more understandable, organized and manageable through
-            personalized academic guidance.
-          </p>
-
-          <p className="text-sm text-muted-foreground mt-6">
-            Genuine student testimonials can be added here as your company
-            collects verified feedback.
-          </p>
-        </div>
-      </section> */}
       <Testimonials></Testimonials>
       <FAQ></FAQ>
-      {/* CTA */}
-      <section id="contact" className="py-24">
-        <div className="max-w-7xl mx-auto px-5 lg:px-8">
-          <div className="bg-primary rounded-3xl px-7 py-16 lg:px-16 text-center relative overflow-hidden">
-
-            <div className="absolute top-0 left-0 w-64 h-64 bg-green-400/20 rounded-full blur-3xl" />
-            <div className="absolute bottom-0 right-0 w-64 h-64 bg-yellow-400/10 rounded-full blur-3xl" />
-
-            <div className="relative max-w-3xl mx-auto">
-              <GraduationCap className="h-14 w-14 text-amber-300 mx-auto mb-6" />
-
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6">
-                Ready to Take the Next Step in Your Research?
-              </h2>
-
-              <p className="text-green-100 text-lg mb-9">
-                Share your academic requirements with us and discover
-                how personalized research guidance can help you move forward.
-              </p>
-
-              <div className="flex flex-col sm:flex-row justify-center gap-4">
-                <Button
-
-                  size="lg"
-                  className="bg-amber-400 text-green-950 hover:bg-amber-300 h-12 px-8"
-                >
-                  <a href="mailto:info@yourcompany.com">
-                    Get in Touch <ArrowRight className="ml-2 h-4 w-4" />
-                  </a>
-                </Button>
-
-                <Button
-
-                  size="lg"
-                  variant="outline"
-                  className="border-white text-white bg-transparent hover:bg-white hover:text-primary h-12 px-8"
-                >
-                  <a href="#services">Explore Services</a>
-                </Button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
+      <CTA></CTA>
 
 
     </div>

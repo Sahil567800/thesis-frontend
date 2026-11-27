@@ -14,6 +14,7 @@ import {
   ShieldCheck,
   ArrowRight,
 } from "lucide-react";
+import CTA from '../components/common/CTA';
 export default function Services() {
 
 
@@ -94,7 +95,7 @@ const fadeInUp = {
   visible: { opacity: 1, y: 0 },
 };
   return <>
-    <Banner heading='Our Services' para='We offer comprehensive research and academic support services designed to help students, scholars, and researchers achieve excellence in their work' btn='About Us'></Banner>
+    <Banner heading='Our Services' sub=' Everything You Need to Make Your' highlight=' Research Stronger.' para='We offer comprehensive research and academic support services designed to help students, scholars, and researchers achieve excellence in their work' btn='About Us'></Banner>
     <section id="services" className="py-24">
       <div className="max-w-7xl mx-auto px-5 lg:px-8">
 
@@ -160,5 +161,6 @@ const fadeInUp = {
         </motion.div>
       </div>
     </section>
+    <CTA></CTA>
   </>
 }

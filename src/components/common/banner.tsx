@@ -1,9 +1,9 @@
 import { motion } from "framer-motion";
 import bannerImg from '/images/banner/thesis-banner.jpg'
 import { ArrowRight, BookOpen, CheckCircle2 } from "lucide-react";
-export default function Banner({heading,para,btn}:{heading:string,para:string,btn:string}){
-    return <>
-          <section className="relative flex min-h-170] items-center overflow-hidden bg-green-950">
+export default function Banner({ heading, sub, highlight, para, btn }: { heading: string, sub: string, highlight: string, para: string, btn: string }) {
+  return <>
+    <section className="relative flex min-h-170] items-center overflow-hidden bg-green-950">
 
       {/* Background image */}
       <img
@@ -27,7 +27,7 @@ export default function Banner({heading,para,btn}:{heading:string,para:string,bt
             className="mb-7 inline-flex items-center gap-2 rounded-full border border-yellow-400/40 bg-white/10 px-4 py-2 text-sm text-yellow-300 backdrop-blur-md"
           >
             <BookOpen size={16} />
-           {heading}
+            {heading}
           </motion.div>
 
           {/* Heading */}
@@ -37,9 +37,9 @@ export default function Banner({heading,para,btn}:{heading:string,para:string,bt
             transition={{ duration: 0.7 }}
             className="text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-7xl"
           >
-          Everything You Need to Make Your 
+           {sub}
             <span className="block text-yellow-400">
-         Research Stronger.
+             {highlight}
             </span>
           </motion.h1>
 
@@ -50,7 +50,7 @@ export default function Banner({heading,para,btn}:{heading:string,para:string,bt
             transition={{ duration: 0.7, delay: 0.2 }}
             className="mt-7 max-w-2xl text-base leading-8 text-green-50/85 sm:text-lg"
           >
-           {para}
+            {para}
           </motion.p>
 
           {/* Features */}
@@ -82,7 +82,7 @@ export default function Banner({heading,para,btn}:{heading:string,para:string,bt
               <ArrowRight size={19} />
             </a>
 
-           
+
           </motion.div>
 
         </div>

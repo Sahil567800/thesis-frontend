@@ -1,51 +1,46 @@
-import { BookOpen, ChartNoAxesCombined, ClipboardCheck, FileText, GraduationCap, Lightbulb, Search } from "lucide-react";
+import { BookOpen, FileText, GraduationCap, Lightbulb, Newspaper } from "lucide-react";
+import { Link } from "react-router-dom";
 
 export default function Footer(){
     const navLinks = [
-    { name: "Home", href: "#home" },
-    { name: "Services", href: "#services" },
-    { name: "About", href: "#about" },
+    { name: "Home", href: "/" },
+    { name: "Services", href: "/services" },
+    { name: "About", href: "/about" },
     { name: "Process", href: "#process" },
-    { name: "Contact", href: "#contact" },
+    { name: "Contact", href: "/contact" },
   ];
-  const services = [
-  {
-    icon: Lightbulb,
-    title: "Research Topic Selection",
-    description:
-      "Get guidance in identifying a focused, relevant and research-worthy topic for your academic project.",
-  },
-  {
-    icon: FileText,
-    title: "Research Proposal",
-    description:
-      "Structure your research objectives, questions, problem statement and proposal with expert guidance.",
-  },
-  {
-    icon: BookOpen,
-    title: "Literature Review",
-    description:
-      "Organize existing research, identify knowledge gaps and develop a well-structured literature review.",
-  },
-  {
-    icon: Search,
-    title: "Research Methodology",
-    description:
-      "Understand research designs, sampling techniques, data collection and appropriate methodologies.",
-  },
-  {
-    icon: ChartNoAxesCombined,
-    title: "Data Analysis Guidance",
-    description:
-      "Get assistance understanding quantitative and qualitative analysis, interpretation and presentation.",
-  },
-  {
-    icon: ClipboardCheck,
-    title: "Editing & Proofreading",
-    description:
-      "Improve academic language, formatting, structure, grammar and referencing consistency.",
-  },
-];
+ const services = [
+    {
+      icon: Lightbulb,
+      title: "Research Topic Selection",
+      description:
+        "Discover a relevant, innovative and research-worthy topic aligned with your academic interests and research goals.",
+    },
+    {
+      icon: FileText,
+      title: "Research Proposal",
+      description:
+        "Develop a well-structured research proposal with clear objectives, research questions, problem statements and scope.",
+    },
+    {
+      icon: BookOpen,
+      title: "Thesis Writing",
+      description:
+        "Get structured guidance throughout your thesis, from chapter organization and literature review to academic presentation.",
+    },
+    {
+      icon: GraduationCap,
+      title: "Dissertation Writing",
+      description:
+        "Receive comprehensive academic guidance to organize, develop and refine your dissertation with clarity and consistency.",
+    },
+    {
+      icon: Newspaper,
+      title: "Research Paper & Article",
+      description:
+        "Prepare well-organized research papers and academic articles with appropriate structure, citations and scholarly presentation.",
+    },
+  ];
     return(
         <>
           <footer className="bg-green-950 text-white pt-16 pb-8">
@@ -73,13 +68,13 @@ export default function Footer(){
               </h3>
               <div className="space-y-3 text-sm text-green-100">
                 {navLinks.map((link) => (
-                  <a
+                  <Link
                     key={link.name}
-                    href={link.href}
+                    to={link.href}
                     className="block hover:text-amber-300 transition-colors"
                   >
                     {link.name}
-                  </a>
+                  </Link>
                 ))}
               </div>
             </div>
@@ -90,13 +85,13 @@ export default function Footer(){
               </h3>
               <div className="space-y-3 text-sm text-green-100">
                 {services.slice(0, 5).map((service) => (
-                  <a
+                  <Link
                     key={service.title}
-                    href="#services"
+                    to="/services"
                     className="block hover:text-amber-300 transition-colors"
                   >
                     {service.title}
-                  </a>
+                  </Link>
                 ))}
               </div>
             </div>

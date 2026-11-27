@@ -8,9 +8,9 @@ export default function Header() {
   const navLinks = [
     { name: "Home", href: "/" },
     { name: "Services", href: "/services" },
-    { name: "About", href: "#about" },
+    { name: "About", href: "/about" },
     { name: "Process", href: "#process" },
-    { name: "Contact", href: "#contact" },
+    { name: "Contact", href: "/contact" },
   ];
   return <>
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-border">
