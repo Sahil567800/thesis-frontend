@@ -9,6 +9,7 @@ import WhatsAppButton from './components/common/whatsapp'
 import Contact from './pages/contact'
 import About from './pages/about'
 import PhoneBtn from './components/common/phone'
+import Resources from './pages/resources'
 function App() {
 
 
@@ -21,6 +22,7 @@ function App() {
             <Route path='/about' element={<About/>}></Route>
             <Route path='/services' element={<Services/>}></Route>
             <Route path='/contact' element={<Contact/>}></Route>
+            <Route path='/resources' element={<Resources/>}></Route>
           </Route>
         </Routes>
         <WhatsAppButton></WhatsAppButton>
